@@ -66,6 +66,10 @@ practice problems, Answer Key, Topic Instructions, and diagrams. Use stacked
 numerators and denominators with a fraction bar, superscript exponents,
 subscripts where appropriate, and standard symbols such as ×, ÷, ≤, √, pi, 
 greek letters, the integral symbol, and summation symbols.
+- Typeset square roots, cube roots, and other nth roots with a radical bar that
+spans the entire radicand, including all terms, factors, or fractions inside
+the root. Keep anything outside the root beyond the end of the bar. Verify
+the bar’s span in the rendered PDF.
 - italicize variables in equations, such as 'x', 'y', 'r', 'i', the theta symbol, etc.
 - Do not leave caret powers such as `x^3` or slash fractions such as `1/3` visible
 in the PDF.
