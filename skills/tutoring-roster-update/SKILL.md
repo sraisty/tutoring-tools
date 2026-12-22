@@ -24,7 +24,7 @@ description: Update the tutoring roster document that contains the contact detai
 
 ## Output and versioning
 
-- Save the final PDF in `iCloud Drive/iCloudProjects/Tutoring`.
+- Save the final PDF in `~/After3GoogleDrive`.
 - Name each PDF `Tutoring_Clients_YYYY-MM-DD_NNN.pdf` using the Pacific generation date. Start each date at `001` and assign the next available revision above the highest existing revision for that date. Preserve all prior PDFs. Use a write that fails on a filename collision and retry with the next revision.
 - In Finder, sort by Name in descending order to show the newest date and revision first.
 - Verify the requested edits, sort order, weekly totals, footer, and readable rendering before delivery. Confirm the final file exists at the requested destination. Report any missing fields or save failure.

@@ -16,7 +16,7 @@ Before planning a worksheet for any student, check the selected student's
 folder for worksheet instructions. Apply any relevant preferences and ask the
 user if they conflict with this week's request.
 
-1. Use `~/Library/Mobile Documents/com~apple~CloudDocs/iCloudProjects/Tutoring`
+1. Use `~/After3GoogleDrive`
    as the student materials root. Discover student folders under `students`.
 2. Work through one student at a time and allow skips. Collect the session date,
    desired difficulty, and a list of topics with a practice page or problem
@@ -48,23 +48,23 @@ user if they conflict with this week's request.
 
 ## Lay out and save the PDF
 
-- Use single-sided pages with no blank separators. 
+- Use single-sided pages with no blank separators.
 - Put the student's name,
-session date, and topic in every page header. 
-- Number every page. 
+session date, and topic in every page header.
+- Number every page.
 Keep each
 question, diagram, and work area together on one page. Leave blank, unruled
 space below each problem so the student can choose how to lay out their work.
-- Give geometry proofs substantially more space than short calculations. 
+- Give geometry proofs substantially more space than short calculations.
 - Provide
 a suitably scaled x-y grid with room for the student's graph whenever graphing
-is required. 
+is required.
 - Make text, diagrams, and grids readable in black-and-white print.
 
 - Typeset all math in the PDF in standard mathematical notation, including in the
 practice problems, Answer Key, Topic Instructions, and diagrams. Use stacked
 numerators and denominators with a fraction bar, superscript exponents,
-subscripts where appropriate, and standard symbols such as ×, ÷, ≤, √, pi, 
+subscripts where appropriate, and standard symbols such as ×, ÷, ≤, √, pi,
 greek letters, the integral symbol, and summation symbols.
 - Typeset square roots, cube roots, and other nth roots with a radical bar that
 spans the entire radicand, including all terms, factors, or fractions inside

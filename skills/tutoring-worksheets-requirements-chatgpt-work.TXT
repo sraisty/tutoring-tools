@@ -16,8 +16,8 @@ Before planning a worksheet for any student, check the selected student's
 folder for worksheet instructions. Apply any relevant preferences and ask the
 user if they conflict with this week's request.
 
-1. Use `~/Library/Mobile Documents/com~apple~CloudDocs/iCloudProjects/Tutoring`
-   as the student materials root. Discover student folders under `students`.
+1. Use `~/After3GoogleDrive/`
+   as the student materials root, which is a mirror of the afterthreelearning@gmail.com Google Drive. Discover student folders under `students`.
 2. Work through one student at a time and allow skips. Collect the session date,
    desired difficulty, and a list of topics with a practice page or problem
    count for each. Use information the user has already provided. Confirm the

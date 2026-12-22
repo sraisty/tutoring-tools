@@ -8,8 +8,7 @@ description: Create parent-facing tutoring session summaries from Sue’s lesson
 ## Purpose
 
 Turn Sue’s post-lesson notes into a searchable PDF she can share with a parent
-and find again later. Use Tutoring_Session_Summary_v2.pdf as the reference for
-the questions and section order.
+and find again later.
 
 ## Collect the session details
 
@@ -29,6 +28,7 @@ the questions and section order.
      free-form response.
 - Allow Sue to skip any question. Omit skipped fields in the parent PDF,
   including the section heading when all its fields are skipped.
+- Match the spelling of the student's name to the name in the student's folder in ~/After3GoogleDrive/students
 
 ## Review and approve
 

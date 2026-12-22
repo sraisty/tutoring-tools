@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Ezra’s Algebra 2 Formula Card</title>
+    <style>
+      @page {
+        size: letter;
+        margin: 0.7in;
+      }
+      body {
+        margin: 0;
+        font:
+          12pt/1.45 Arial,
+          sans-serif;
+        color: #181818;
+      }
+      h1 {
+        font-size: 25pt;
+        line-height: 1.12;
+        margin: 0 0 12pt;
+      }
+      p {
+        margin: 0 0 14pt;
+      }
+      .card {
+        box-sizing: border-box;
+        width: 5in;
+        height: 3in;
+        margin: 20pt auto;
+        padding: 8pt 9pt;
+        border: 1px dashed #444;
+        font:
+          10pt/1.17 Georgia,
+          serif;
+      }
+      .card h2 {
+        font:
+          bold 8pt Arial,
+          sans-serif;
+        margin: 4pt 0 2pt;
+      }
+      .card h2:first-child {
+        margin-top: 0;
+      }
+      .row {
+        white-space: nowrap;
+      }
+      .frac {
+        display: inline-flex;
+        flex-direction: column;
+        text-align: center;
+        vertical-align: middle;
+        line-height: 1;
+      }
+      .frac > span:first-child {
+        border-bottom: 1px solid;
+        padding: 0 2px;
+      }
+      .note {
+        font-size: 11pt;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Ezra’s Algebra 2 Formula Card</h1>
+    <p>
+      Copy the formulas inside the dashed border onto one side of a 3 × 5-inch
+      index card. If space is tight, copy the quadratics and polynomial division
+      sections first, then add the formulas you’re most likely to mix up.
+    </p>
+    <section class="card" aria-label="Formula card">
+      <h2>Quadratics</h2>
+      <div class="row">
+        <i>x</i> =
+        <span class="frac">
+          <span
+            >−<i>b</i> ± √<span style="border-top: 1px solid"
+              ><i>b</i>² − 4<i>ac</i></span
+            ></span
+          >
+          <span>2<i>a</i></span>
+        </span>
+        &emsp; Δ = <i>b</i>² − 4<i>ac</i> &emsp; <i>x</i><sub>v</sub> =
+        <span class="frac"
+          ><span>−<i>b</i></span> <span>2<i>a</i></span></span
+        >, <i>y</i><sub>v</sub> = <i>f</i>(<i>x</i><sub>v</sub>)
+      </div>
+      <div class="row">
+        <i>y</i> = <i>a</i>(<i>x</i> − <i>h</i>)² + <i>k</i> &emsp; <i>y</i> =
+        <i>a</i>(<i>x</i> − <i>r</i>₁)(<i>x</i> − <i>r</i>₂)
+      </div>
+      <h2>Lines</h2>
+      <div class="row">
+        <i>m</i> =
+        <span class="frac"
+          ><span><i>y</i>₂ − <i>y</i>₁</span>
+          <span><i>x</i>₂ − <i>x</i>₁</span></span
+        >
+        &emsp; <i>y</i> − <i>y</i>₁ = <i>m</i>(<i>x</i> − <i>x</i>₁) &emsp;
+        <i>m</i><sub>⊥</sub> =
+        <span class="frac"
+          ><span>−1</span><span><i>m</i></span></span
+        >
+      </div>
+      <div class="row">
+        <i>Ax</i> + <i>By</i> = <i>C</i> &emsp; <i>m</i> =
+        <span class="frac"
+          ><span>−<i>A</i></span
+          ><span><i>B</i></span></span
+        >
+        &emsp; (0,
+        <span class="frac"
+          ><span><i>C</i></span
+          ><span><i>B</i></span></span
+        >) &emsp; (<span class="frac"
+          ><span><i>C</i></span
+          ><span><i>A</i></span></span
+        >, 0)
+      </div>
+      <h2>Transformations and complex numbers</h2>
+      <div class="row">
+        <i>g</i>(<i>x</i>) = <i>a f</i>(<i>b</i>(<i>x</i> − <i>h</i>)) +
+        <i>k</i> &emsp; <i>i</i>² = −1 &emsp; <i>i</i>³ = −<i>i</i> &emsp;
+        <i>i</i>⁴ = 1
+      </div>
+      <h2>Polynomial division and factoring</h2>
+      <div class="row">
+        <i>P</i>(<i>x</i>) = (<i>x</i> − <i>c</i>)<i>Q</i>(<i>x</i>) +
+        <i>r</i> &emsp; <i>r</i> = <i>P</i>(<i>c</i>) &emsp; <i>r</i> = 0 ⇔ (<i
+          >x</i
+        >
+        − <i>c</i>) is a factor
+      </div>
+      <div class="row">
+        <i>a</i>² − <i>b</i>² = (<i>a</i> − <i>b</i>)(<i>a</i> + <i>b</i>)
+        &emsp; (<i>a</i> ± <i>b</i>)² = <i>a</i>² ± 2<i>ab</i> + <i>b</i>²
+      </div>
+      <div class="row">
+        <i>a</i>³ ± <i>b</i>³ = (<i>a</i> ± <i>b</i>)(<i>a</i>² ∓ <i>ab</i> +
+        <i>b</i>²)
+      </div>
+    </section>
+    <p class="note">
+      The discriminant, Δ, tells you how many real solutions a quadratic has. A
+      positive value gives two, zero gives one, and a negative value gives none.
+      Use the line formulas only when their denominators are nonzero.
+    </p>
+    <p class="note">
+      For the Remainder Theorem, read the divisor as <i>x</i> − <i>c</i>. If the
+      divisor is <i>x</i> + 2, then <i>c</i> = −2. A known remainder also gives
+      you the value of <i>P</i>(−2).
+    </p>
+  </body>
+</html>
